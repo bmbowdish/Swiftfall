@@ -1,0 +1,11 @@
+{
+ "object": "bulk_data",
+ "id": "27bf3214-1271-490b-bdfe-c0be6c23d02e",
+ "type": "oracle_cards",
+ "updated_at": "2026-11-30T22:01:58.638+00:00",
+ "uri": "https://api.scryfall.com/bulk-data/27bf3214-1271-490b-bdfe-c0be6c23d02e",
+ "name": "Oracle Cards",
+ "description": "A JSON file containing one Scryfall card object for each Oracle ID on Scryfall. The chosen sets for the cards are an attempt to return the most up-to-date recognizable version of the card.",
+ "jsonl_download_uri": "https://data.scryfall.io/oracle-cards/oracle-cards-20261130220158.jsonl.gz",
+ "compressed_size": 25573442
+}

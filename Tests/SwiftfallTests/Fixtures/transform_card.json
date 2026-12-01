@@ -1,0 +1,200 @@
+{
+ "object": "card",
+ "id": "6904ea20-e504-47da-95a0-08739fdde260",
+ "oracle_id": "edd531b9-f615-4399-8c8c-1c5e18c4acbf",
+ "multiverse_ids": [
+  685883
+ ],
+ "mtgo_id": 135494,
+ "tcgplayer_id": 609611,
+ "cardmarket_id": 804969,
+ "name": "Delver of Secrets // Insectile Aberration",
+ "lang": "en",
+ "released_at": "2025-01-24",
+ "uri": "https://api.scryfall.com/cards/6904ea20-e504-47da-95a0-08739fdde260",
+ "scryfall_uri": "https://scryfall.com/card/inr/60/delver-of-secrets-insectile-aberration?utm_source=api",
+ "layout": "transform",
+ "highres_image": true,
+ "image_status": "highres_scan",
+ "image_updated_at": "2026-07-13T02:02:53Z",
+ "cmc": 1.0,
+ "type_line": "Creature — Human Wizard // Creature — Human Insect",
+ "color_identity": [
+  "U"
+ ],
+ "keywords": [
+  "Flying",
+  "Transform"
+ ],
+ "card_faces": [
+  {
+   "object": "card_face",
+   "name": "Delver of Secrets",
+   "mana_cost": "{U}",
+   "type_line": "Creature — Human Wizard",
+   "oracle_text": "At the beginning of your upkeep, look at the top card of your library. You may reveal that card. If an instant or sorcery card is revealed this way, transform this creature.",
+   "colors": [
+    "U"
+   ],
+   "power": "1",
+   "toughness": "1",
+   "artist": "Nils Hamm",
+   "artist_id": "c540d1fc-1500-457f-93cf-d6069ee66546",
+   "illustration_id": "1c2fee9b-89ea-4ab1-a751-451c3cd65a88",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173",
+    "normal": "https://cards.scryfall.io/normal/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173",
+    "large": "https://cards.scryfall.io/large/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173",
+    "png": "https://cards.scryfall.io/png/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.png?1783908173",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173",
+    "thumb": "https://cards.scryfall.io/thumb/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.webp?1783908173",
+    "grid": "https://cards.scryfall.io/grid/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.webp?1783908173",
+    "display": "https://cards.scryfall.io/display/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.webp?1783908173",
+    "art": "https://cards.scryfall.io/art/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.webp?1783908173",
+    "crop": "https://cards.scryfall.io/crop/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.webp?1783908173",
+    "jpeg": "https://cards.scryfall.io/normal/front/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173"
+   }
+  },
+  {
+   "object": "card_face",
+   "name": "Insectile Aberration",
+   "mana_cost": "",
+   "type_line": "Creature — Human Insect",
+   "oracle_text": "Flying",
+   "colors": [
+    "U"
+   ],
+   "color_indicator": [
+    "U"
+   ],
+   "power": "3",
+   "toughness": "2",
+   "flavor_text": "\"Unfortunately, all my test animals have died or escaped, so I shall be the final subject. I feel no fear. This is a momentous night.\"\n—Laboratory notes, final entry",
+   "artist": "Nils Hamm",
+   "artist_id": "c540d1fc-1500-457f-93cf-d6069ee66546",
+   "illustration_id": "c2b5f731-771b-4949-90f3-0ad40d676100",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173",
+    "normal": "https://cards.scryfall.io/normal/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173",
+    "large": "https://cards.scryfall.io/large/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173",
+    "png": "https://cards.scryfall.io/png/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.png?1783908173",
+    "art_crop": "https://cards.scryfall.io/art_crop/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173",
+    "border_crop": "https://cards.scryfall.io/border_crop/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173",
+    "thumb": "https://cards.scryfall.io/thumb/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.webp?1783908173",
+    "grid": "https://cards.scryfall.io/grid/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.webp?1783908173",
+    "display": "https://cards.scryfall.io/display/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.webp?1783908173",
+    "art": "https://cards.scryfall.io/art/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.webp?1783908173",
+    "crop": "https://cards.scryfall.io/crop/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.webp?1783908173",
+    "jpeg": "https://cards.scryfall.io/normal/back/6/9/6904ea20-e504-47da-95a0-08739fdde260.jpg?1783908173"
+   }
+  }
+ ],
+ "all_parts": [
+  {
+   "object": "related_card",
+   "id": "99ce1bee-8f95-4284-8e06-9de9bfcb53b5",
+   "component": "combo_piece",
+   "name": "Innistrad Checklist",
+   "type_line": "Card",
+   "uri": "https://api.scryfall.com/cards/99ce1bee-8f95-4284-8e06-9de9bfcb53b5"
+  },
+  {
+   "object": "related_card",
+   "id": "871c4ccc-5a14-4583-b4c7-6f2d2aeb8253",
+   "component": "combo_piece",
+   "name": "Delver of Secrets // Insectile Aberration",
+   "type_line": "Creature — Human Wizard // Creature — Human Insect",
+   "uri": "https://api.scryfall.com/cards/871c4ccc-5a14-4583-b4c7-6f2d2aeb8253"
+  }
+ ],
+ "legalities": {
+  "standard": "not_legal",
+  "future": "not_legal",
+  "historic": "legal",
+  "timeless": "legal",
+  "gladiator": "legal",
+  "pioneer": "legal",
+  "modern": "legal",
+  "legacy": "legal",
+  "pauper": "legal",
+  "vintage": "legal",
+  "penny": "not_legal",
+  "commander": "legal",
+  "oathbreaker": "legal",
+  "standardbrawl": "not_legal",
+  "brawl": "legal",
+  "competitivebrawl": "legal",
+  "alchemy": "not_legal",
+  "paupercommander": "legal",
+  "duel": "legal",
+  "oldschool": "not_legal",
+  "premodern": "not_legal",
+  "predh": "not_legal",
+  "tlr": "legal"
+ },
+ "games": [
+  "paper",
+  "mtgo"
+ ],
+ "reserved": false,
+ "game_changer": false,
+ "foil": true,
+ "nonfoil": true,
+ "finishes": [
+  "nonfoil",
+  "foil"
+ ],
+ "oversized": false,
+ "promo": false,
+ "reprint": true,
+ "variation": false,
+ "set_id": "b9618c8c-9f31-4b42-9798-2991893c27bf",
+ "set": "inr",
+ "set_name": "Innistrad Remastered",
+ "set_type": "masters",
+ "set_uri": "https://api.scryfall.com/sets/b9618c8c-9f31-4b42-9798-2991893c27bf",
+ "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Ainr&unique=prints",
+ "scryfall_set_uri": "https://scryfall.com/sets/inr?utm_source=api",
+ "rulings_uri": "https://api.scryfall.com/cards/6904ea20-e504-47da-95a0-08739fdde260/rulings",
+ "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3Aedd531b9-f615-4399-8c8c-1c5e18c4acbf&unique=prints",
+ "collector_number": "60",
+ "digital": false,
+ "rarity": "common",
+ "artist": "Nils Hamm",
+ "artist_ids": [
+  "c540d1fc-1500-457f-93cf-d6069ee66546"
+ ],
+ "border_color": "black",
+ "frame": "2015",
+ "full_art": false,
+ "textless": false,
+ "booster": true,
+ "story_spotlight": false,
+ "edhrec_rank": 16389,
+ "penny_rank": 178,
+ "preview": {
+  "source": "Wizards of the Coast",
+  "source_uri": "",
+  "previewed_at": "2025-01-07"
+ },
+ "prices": {
+  "usd": "0.28",
+  "usd_foil": "0.33",
+  "usd_etched": null,
+  "eur": "0.50",
+  "eur_foil": "0.51",
+  "tix": "0.04"
+ },
+ "related_uris": {
+  "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=685883&printed=false",
+  "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DDelver%2Bof%2BSecrets%2B%252F%252F%2BInsectile%2BAberration",
+  "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DDelver%2Bof%2BSecrets%2B%252F%252F%2BInsectile%2BAberration",
+  "edhrec": "https://edhrec.com/route/?cc=Delver+of+Secrets"
+ },
+ "purchase_uris": {
+  "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F609611%3Fpage%3D1",
+  "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=804969&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+  "cardhoarder": "https://www.cardhoarder.com/cards/135494?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+ }
+}
