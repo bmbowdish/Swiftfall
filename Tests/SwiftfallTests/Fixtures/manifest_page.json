@@ -1,0 +1,30 @@
+{
+ "object": "list",
+ "total_cards": 117618,
+ "has_more": true,
+ "next_page": "https://api.scryfall.com/cards/manifest?lang=en&order=released&page=2",
+ "data": [
+  {
+   "id": "0689b1b8-84be-4cc8-be4b-4461fefa885b",
+   "oracle_id": "22be49fa-33a6-47fa-9bfc-f06e044d3cdc",
+   "name": "Giant",
+   "set_code": "tmdd",
+   "collector_number": "12",
+   "lang": "en",
+   "created_at": null,
+   "data_updated_at": null,
+   "image_updated_at": "2026-10-10T13:01:28Z"
+  },
+  {
+   "id": "09ac862f-0a51-44dd-b86f-9412b8218b13",
+   "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+   "name": "Plains",
+   "set_code": "mdd",
+   "collector_number": "292",
+   "lang": "en",
+   "created_at": null,
+   "data_updated_at": null,
+   "image_updated_at": "2026-10-09T20:40:23Z"
+  }
+ ]
+}

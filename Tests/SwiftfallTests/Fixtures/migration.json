@@ -1,0 +1,18 @@
+{
+ "object": "migration",
+ "id": "c0793a29-fc56-4af9-b334-ec9b012a9433",
+ "uri": "https://api.scryfall.com/migrations/c0793a29-fc56-4af9-b334-ec9b012a9433",
+ "performed_at": "2026-11-12",
+ "migration_strategy": "merge",
+ "old_scryfall_id": "05771be9-8a55-47a5-b13b-dff81a551834",
+ "new_scryfall_id": "c41554e7-2a07-4cc7-b01b-44deed08e588",
+ "note": "CMM was not released in Portuguese",
+ "metadata": {
+  "id": "05771be9-8a55-47a5-b13b-dff81a551834",
+  "lang": "pt",
+  "name": "Kozilek, the Great Distortion",
+  "set_code": "cmm",
+  "oracle_id": "4c1c1537-e519-4e2f-9bc2-d34b289d4487",
+  "collector_number": "2"
+ }
+}
